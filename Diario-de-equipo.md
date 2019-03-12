@@ -8,7 +8,7 @@ Rafael y Juan Carlos trabajan en los mockups y Pepe y Carmen en las plantillas y
 Se fija sesión de trabajo semanal los martes de 12.30-2.30h.
 
 Excepcionalmente, en caso de entrega, como ocurre esta semana y debido a las dudas, se acuerda continuar trabajando tras la clase.
--
+
 ## Tareas: 
 Rafael y Juan Carlos modificarán página about us con nombre e imagen de cada miembro del equipo y pasarán la cabecera y pie a archivo aparte include.
 
