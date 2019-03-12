@@ -1,4 +1,4 @@
-**tecnogad! wiki**
+**tecnogad!**
 # 2019/02/12
 Se trabaja conjuntamente en un nuevo proyecto de aplicación híbrida:
 Se decide hacer una aplicación que permita subir imágenes a IMGUR, reconocerla y catalogarla con Google y traducir las etiquetas con microsoft.
