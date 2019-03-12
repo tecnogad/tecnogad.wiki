@@ -1,1 +1,1 @@
-Welcome to the tecnogad wiki!
+tecnogad! wiki
